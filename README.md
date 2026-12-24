@@ -130,7 +130,7 @@ A screenshot or a short video helps.
 - XDroid360 is not affiliated with, endorsed by or sponsored by Microsoft, Xbox, or any game publisher.
   "Xbox" and "Xbox 360" are trademarks of Microsoft Corporation. Game names are trademarks of their
   respective owners and are used only to describe compatibility.
-- XDroid360 contains no Microsoft code, firmware, keys or SDK material, and no copyrighted game content.
+- XDroid360 contains no Microsoft code, firmware or SDK material, and no copyrighted game content.
 - Piracy is not supported. Use only games you own and dumped yourself from your own discs or console.
   Do not ask for, link to or share game files, keys or firmware in this repository.
 - **Box art** is fetched from Microsoft's public marketplace image host by title ID, only when you
